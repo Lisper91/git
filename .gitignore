@@ -1,0 +1,6 @@
+﻿outputs/
+work/
+.codex/
+.agents/
+__pycache__/
+*.pyc
